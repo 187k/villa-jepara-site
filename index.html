@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Villa Mororejo — Beachfront Villa in Jepara, Indonesia</title>
+  <meta name="description" content="A quiet beachfront villa for rent in Mororejo, Jepara, Central Java. Wake up to the Java Sea.">
+  <meta property="og:title" content="Villa Mororejo — Beachfront Villa in Jepara">
+  <meta property="og:description" content="A quiet beachfront villa for rent in Mororejo, Jepara, Central Java.">
+  <meta property="og:image" content="images/hero.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#top" class="logo">Villa <span>Mororejo</span></a>
+
+      <nav class="nav" id="nav">
+        <a href="#about" data-i18n="nav.about">The Villa</a>
+        <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
+        <a href="#amenities" data-i18n="nav.amenities">Amenities</a>
+        <a href="#location" data-i18n="nav.location">Location</a>
+        <a href="#booking" class="nav__cta" data-i18n="nav.book">Book a stay</a>
+      </nav>
+
+      <div class="header__actions">
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" class="lang__btn" data-lang="en">EN</button>
+          <button type="button" class="lang__btn" data-lang="id">ID</button>
+        </div>
+        <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero__bg" role="img" aria-label="Villa by the beach"></div>
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <p class="eyebrow eyebrow--light" data-i18n="hero.eyebrow">Mororejo · Jepara · Central Java</p>
+        <h1 class="hero__title" data-i18n="hero.title">Your quiet home<br>on the Java Sea</h1>
+        <p class="hero__text" data-i18n="hero.text">A private beachfront villa where mornings start with the sound of waves and evenings end with golden sunsets.</p>
+        <div class="hero__buttons">
+          <a href="#booking" class="btn btn--primary" data-i18n="hero.cta">Check availability</a>
+          <a href="#about" class="btn btn--ghost" data-i18n="hero.more">Discover the villa</a>
+        </div>
+      </div>
+      <a href="#about" class="hero__scroll" aria-label="Scroll down"></a>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container about__grid">
+        <div class="about__text reveal">
+          <p class="eyebrow" data-i18n="about.eyebrow">The Villa</p>
+          <h2 class="section__title" data-i18n="about.title">Barefoot luxury, steps from the sand</h2>
+          <p data-i18n="about.p1">Set right on the shoreline of Mororejo, our villa is a calm retreat away from the crowds. Open living spaces, natural materials and warm Javanese teak craftsmanship — Jepara is famous for it — create a space that feels both modern and rooted in place.</p>
+          <p data-i18n="about.p2">Spend your days swimming, reading in the shade, or exploring the coast. In the evening, gather on the terrace as the sun sinks into the sea.</p>
+        </div>
+        <div class="about__image reveal" role="img" aria-label="Villa interior"></div>
+      </div>
+
+      <div class="container">
+        <ul class="facts reveal">
+          <li><strong>3</strong><span data-i18n="facts.bedrooms">Bedrooms</span></li>
+          <li><strong>6</strong><span data-i18n="facts.guests">Guests</span></li>
+          <li><strong>3</strong><span data-i18n="facts.bathrooms">Bathrooms</span></li>
+          <li><strong>0 m</strong><span data-i18n="facts.beach">To the beach</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section section--tint" id="gallery">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow" data-i18n="gallery.eyebrow">Gallery</p>
+          <h2 class="section__title" data-i18n="gallery.title">A glimpse of coastal life</h2>
+        </div>
+        <div class="gallery reveal">
+          <figure class="gallery__item gallery__item--tall g1"></figure>
+          <figure class="gallery__item g2"></figure>
+          <figure class="gallery__item g3"></figure>
+          <figure class="gallery__item gallery__item--wide g4"></figure>
+          <figure class="gallery__item g5"></figure>
+          <figure class="gallery__item g6"></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ AMENITIES ============ -->
+    <section class="section" id="amenities">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow" data-i18n="amen.eyebrow">Amenities</p>
+          <h2 class="section__title" data-i18n="amen.title">Everything for an easy stay</h2>
+        </div>
+        <ul class="amenities reveal">
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M2 18c2 0 2-1.5 4-1.5S8 18 10 18s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5M2 14c2 0 2-1.5 4-1.5S8 14 10 14s2-1.5 4-1.5 2 1.5 4 1.5 2-1.5 4-1.5M6 10V5a2 2 0 0 1 4 0M14 10V5a2 2 0 0 1 4 0M6 7h8"/></svg>
+            <h3 data-i18n="amen.pool">Private pool</h3>
+            <p data-i18n="amen.pool.d">Overlooking the sea</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M3 20h18M5 20c0-4 3-7 7-7s7 3 7 7M12 13V4M12 4l5 3"/></svg>
+            <h3 data-i18n="amen.beach">Beach access</h3>
+            <p data-i18n="amen.beach.d">Straight from the garden</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19.5h.01"/></svg>
+            <h3 data-i18n="amen.wifi">Fast Wi-Fi</h3>
+            <p data-i18n="amen.wifi.d">Work remotely with a view</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg>
+            <h3 data-i18n="amen.ac">Air conditioning</h3>
+            <p data-i18n="amen.ac.d">In every bedroom</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M4 11h16v3a6 6 0 0 1-6 6h-4a6 6 0 0 1-6-6v-3ZM8 7c0-1 1-1 1-2s-1-1-1-2M12 7c0-1 1-1 1-2s-1-1-1-2M16 7c0-1 1-1 1-2s-1-1-1-2"/></svg>
+            <h3 data-i18n="amen.kitchen">Full kitchen</h3>
+            <p data-i18n="amen.kitchen.d">Cook with local seafood</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M5 17h14l-1.5-5h-11L5 17ZM7 17v2M17 17v2M6.5 12 8 7h8l1.5 5"/></svg>
+            <h3 data-i18n="amen.parking">Free parking</h3>
+            <p data-i18n="amen.parking.d">Secure, on-site</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18ZM12 7v5l3 2"/></svg>
+            <h3 data-i18n="amen.service">Daily housekeeping</h3>
+            <p data-i18n="amen.service.d">Friendly local staff</p>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24"><path d="M3 20h18M6 20V10l6-5 6 5v10M10 20v-5h4v5"/></svg>
+            <h3 data-i18n="amen.terrace">Sunset terrace</h3>
+            <p data-i18n="amen.terrace.d">With outdoor dining</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ LOCATION ============ -->
+    <section class="section section--tint" id="location">
+      <div class="container location__grid">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="loc.eyebrow">Location</p>
+          <h2 class="section__title" data-i18n="loc.title">Mororejo, on the north coast of Java</h2>
+          <p data-i18n="loc.p">Mororejo is a peaceful coastal village in Jepara regency, Central Java — known for its calm beaches, fishing boats and world-famous woodcarving. It's the perfect base to slow down, and the gateway to the Karimunjawa islands.</p>
+          <ul class="nearby">
+            <li><span data-i18n="loc.n1">Jepara town &amp; woodcarving workshops</span></li>
+            <li><span data-i18n="loc.n2">Ferry port to Karimunjawa islands</span></li>
+            <li><span data-i18n="loc.n3">Local seafood warungs &amp; fish market</span></li>
+            <li><span data-i18n="loc.n4">Semarang airport (SRG) by car</span></li>
+          </ul>
+        </div>
+        <div class="map reveal">
+          <iframe
+            title="Map: Mororejo, Jepara"
+            src="https://maps.google.com/maps?q=Mororejo%2C%20Jepara%2C%20Central%20Java%2C%20Indonesia&z=13&output=embed"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING ============ -->
+    <section class="section booking" id="booking">
+      <div class="container booking__grid">
+        <div class="booking__intro reveal">
+          <p class="eyebrow" data-i18n="book.eyebrow">Book a stay</p>
+          <h2 class="section__title" data-i18n="book.title">Plan your escape</h2>
+          <p data-i18n="book.p">Send us your dates and we'll get back to you within a few hours with availability and the best rate.</p>
+          <ul class="booking__perks">
+            <li data-i18n="book.perk1">Best price when booking direct</li>
+            <li data-i18n="book.perk2">No booking fees</li>
+            <li data-i18n="book.perk3">Airport transfer on request</li>
+          </ul>
+        </div>
+
+        <form class="form reveal" id="bookingForm" novalidate>
+          <div class="form__row">
+            <label class="field">
+              <span data-i18n="form.name">Full name</span>
+              <input type="text" name="name" required autocomplete="name">
+            </label>
+          </div>
+          <div class="form__row form__row--2">
+            <label class="field">
+              <span data-i18n="form.email">Email</span>
+              <input type="email" name="email" required autocomplete="email">
+            </label>
+            <label class="field">
+              <span data-i18n="form.phone">Phone / WhatsApp</span>
+              <input type="tel" name="phone" required autocomplete="tel" placeholder="+62">
+            </label>
+          </div>
+          <div class="form__row form__row--3">
+            <label class="field">
+              <span data-i18n="form.checkin">Check-in</span>
+              <input type="date" name="checkin" required>
+            </label>
+            <label class="field">
+              <span data-i18n="form.checkout">Check-out</span>
+              <input type="date" name="checkout" required>
+            </label>
+            <label class="field">
+              <span data-i18n="form.guests">Guests</span>
+              <select name="guests">
+                <option>1</option><option selected>2</option><option>3</option>
+                <option>4</option><option>5</option><option>6</option>
+              </select>
+            </label>
+          </div>
+          <div class="form__row">
+            <label class="field">
+              <span data-i18n="form.message">Message (optional)</span>
+              <textarea name="message" rows="4" data-i18n-placeholder="form.message.ph" placeholder="Special requests, arrival time, questions…"></textarea>
+            </label>
+          </div>
+
+          <!-- honeypot (anti-spam): hidden from humans -->
+          <label class="hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+          <input type="hidden" name="lang" value="en">
+
+          <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+            <span data-i18n="form.submit">Send request</span>
+          </button>
+          <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a href="#top" class="logo logo--footer">Villa <span>Mororejo</span></a>
+        <p class="footer__addr">Mororejo, Jepara, Central Java, Indonesia</p>
+      </div>
+      <div class="footer__contacts">
+        <a href="https://wa.me/620000000000" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="mailto:hello@example.com">hello@example.com</a>
+        <a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> Villa Mororejo</span>
+      <span data-i18n="footer.made">Made with care on the Java coast</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
